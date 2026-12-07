@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "codespell-project/actions-codespell",
+    "synced_tag": "v2.4.3",
+    "synced_commit": "e3258cca84ce02b0bb36a3d41f2c18f719a0cc1a",
+    "archived": false
+  }
+}
